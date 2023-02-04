@@ -1,6 +1,7 @@
-## Overview
+## Table of Contents
 
-A list of helpful resources for creating a CHIP-8 emulator
+* [Technical Documentation](#chip-8-documentation-resources)
+* [Game archives](#game-archives)
 
 ## CHIP-8 documentation resources
 
