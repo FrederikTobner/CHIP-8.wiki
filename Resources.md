@@ -1,4 +1,4 @@
-# Resources
+## Overview
 
 A list of helpful resources for creating a CHIP-8 emulator
 
