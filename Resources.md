@@ -1,5 +1,3 @@
-## Table of Contents
-
 ### CHIP-8 documentation resources
 
 * [Wikipedia](https://en.wikipedia.org/wiki/CHIP-8)
