@@ -24,4 +24,4 @@ Instruction set of the CHIP-8
 | 0xFX1E                     | Adds VX to I. VF is not affected                                                        | ADDI                    |
 | 0xFX33                     | Stores the representation of VX, with the hundreds digit in memory at location in I, the tens digit at location I+1, and the ones digit at location I+2 | STBC                    |
 | 0xFX55                     | Stores from V0 to VX (including VX) in memory, starting at address I. The offset from I is increased by 1 for each value written, but I itself is left unmodified | STMR                    |
-| 0xFX65                     | Fills from V0 to VX (including VX) with values from memory, starting at address I. The offset from I is increased by 1 for each value read, but I itself is left unmodified | FMR                     |
+| 0xFX65                     | Fills from V0 to VX (including VX) with values from memory, starting at address I. The offset from I is increased by 1 for each value read, but I itself is left unmodified | FMR VX                    |
