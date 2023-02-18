@@ -16,6 +16,7 @@ Instruction set of the CHIP-8
 | 0x8XY7                     | Sets VX to VY minus VX. VY is set to 0 when there's a borrow, and 1 when there is not | MOVS                    |
 | 0x8XYE                     | Stores the most significant bit of VX in VY and then shifts VX to the left by 1 | STMS                    |
 | 0x9XY0                     | Skips the next instruction if VX does not equal VY. (Usually the next instruction is a jump to skip a code block) | SKNE                    |
+| 0xANNN                     | Sets I to the address NNN | MOV I 0x0NNN                     |
 | 0xBNNN                     | Jumps to the address NNN plus V0 | JRB                     |
 | 0xEX9E                     | Skips the next instruction if the key stored in VX is pressed (usually the next instruction is a jump to skip a code block) | SKP                     |
 | 0xFX00                     | Prints the character stored in the register VX in the console | PRT                     |
