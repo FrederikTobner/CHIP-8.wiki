@@ -12,9 +12,9 @@ Instruction set of the CHIP-8
 | 0x8XY3                     | Sets VX to VX xor VY | MOVX                    |
 | 0x8XY4                     | Adds VY to VX. VF is set to 1 when there's a carry, and to 0 when there is not | ADDV                    |
 | 0x8XY5                     | VY is subtracted from VX. VF is set to 0 when there's a borrow, and 1 when there is not | SUB                     |
-| 0x8XY6                     | Stores the least significant bit of VX in VF and then shifts VX to the right by 1 | STLS                    |
-| 0x8XY7                     | Sets VX to VY minus VX. VF is set to 0 when there's a borrow, and 1 when there is not | MOVS                    |
-| 0x8XYE                     | Stores the most significant bit of VX in VF and then shifts VX to the left by 1 | STMS                    |
+| 0x8XY6                     | Stores the least significant bit of VX in VY and then shifts VX to the right by 1 | STLS                    |
+| 0x8XY7                     | Sets VX to VY minus VX. VY is set to 0 when there's a borrow, and 1 when there is not | MOVS                    |
+| 0x8XYE                     | Stores the most significant bit of VX in VY and then shifts VX to the left by 1 | STMS                    |
 | 0x9XY0                     | Skips the next instruction if VX does not equal VY. (Usually the next instruction is a jump to skip a code block) | SKNE                    |
 | 0xBNNN                     | Jumps to the address NNN plus V0 | JRB                     |
 | 0xEX9E                     | Skips the next instruction if the key stored in VX is pressed (usually the next instruction is a jump to skip a code block) | SKP                     |
