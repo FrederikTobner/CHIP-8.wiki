@@ -1,14 +1,14 @@
 Instruction set of the CHIP-8
 | Mnemonic representation | Hexadecimal representation | Description                                                                             |
 |-------------------------|----------------------------|-----------------------------------------------------------------------------------------|
-| ADDI                    | 0xFX1E                     | Adds VX to I. VF is not affected |
+| ADDI                    | 0xFX1E                     | Adds VX to I. VF is not affected                                                        |
 | ADDV                    | 0x8XY4                     | Adds VY to VX. VF is set to 1 when there's a carry, and to 0 when there is not |
 | CAL                     | 0x2NNN                     | Calls subroutine at NNN |
 | CLS                     | 0x00E0                     | Clears the screen |
 | FMR                     | 0xFX65                     | Fills from V0 to VX (including VX) with values from memory, starting at address I. The offset from I is increased by 1 for each value read, but I itself is left unmodified |
 | JMP                     | 0x1NNN                     | Jumps to address NNN |
 | JRB                     | 0xBNNN                     | Jumps to the address NNN plus V0 |
-| MOV                     | 0x6XNN                     | Sets VX to NN |
+| MOV                     | 0x6XNN / 0xA000 / 0xf015 / 0xF018   | Sets VX to NN |
 | MOVA                    | 0x8XY2                     | Sets VX to VX and VY. (bitwise AND operation) |
 | MOVO                    | 0x8XY1                     | Sets VX to VX or VY. (bitwise OR operation)|
 | MOVS                    | 0x8XY7                     | Sets VX to VY minus VX. VF is set to 0 when there's a borrow, and 1 when there is not |
