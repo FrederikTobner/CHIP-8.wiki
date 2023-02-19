@@ -10,7 +10,7 @@ Instruction set of the CHIP-8
 | 0x8XY1                     | Sets VX to VX or VY. (bitwise OR operation)| MOVO VX VY                   |
 | 0x8XY2                     | Sets VX to VX and VY. (bitwise AND operation) | MOVA VX VY                   |
 | 0x8XY3                     | Sets VX to VX xor VY | MOVX VX VY                   |
-| 0x8XY4                     | Adds VY to VX. VF is set to 1 when there's a carry, and to 0 when there is not | ADDV                    |
+| 0x8XY4                     | Adds VY to VX. VF is set to 1 when there's a carry, and to 0 when there is not | ADDV VX VY                   |
 | 0x8XY5                     | VY is subtracted from VX. VF is set to 0 when there's a borrow, and 1 when there is not | SUB VX VY           |
 | 0x8XY6                     | Stores the least significant bit of VX in VY and then shifts VX to the right by 1 | STLS VX VY                  |
 | 0x8XY7                     | Sets VX to VY minus VX. VY is set to 0 when there's a borrow, and 1 when there is not | MOVS VX VY                |
