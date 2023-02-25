@@ -2,6 +2,7 @@ Instruction set of the CHIP-8
 | Hexadecimal representation | Description                                                                             | Mnemonic representation |
 |----------------------------|-----------------------------------------------------------------------------------------|-------------------------|
 | 0x00E0                     | Clears the screen | CLS                     |
+| 0x00E1                     | Toggle the graphics system | TGS                     |
 | 0x00EE                     | Returns from a subroutine | RET                     |
 | 0x1NNN                     | Jumps to address NNN | JMP 0x0NNN                    |
 | 0x2NNN                     | Calls subroutine at NNN | CAL 0x0NNN                    |
