@@ -19,7 +19,7 @@ Instruction set of the CHIP-8
 | 0x9XY0                     | Skips the next instruction if VX does not equal VY | SKNE VX VY                   |
 | 0xANNN                     | Sets I to the address NNN | MOV I 0x0NNN                     |
 | 0xBNNN                     | Jumps to the address NNN plus V0 | JRB 0xNNN                    |
-| 0xDXYN                     |  Draws a sprite at coordinate (VX, VY) that has a width of 8 pixels and a height of N pixels. Each row of 8 pixels is read as bit-coded starting from memory location I. I value does not change after the execution of this instruction. As described above, VF is set to 1 if any screen pixels are flipped from set to unset when the sprite is drawn, and to 0 if that does not happen | DSP V0 V1 0xf                    |
+| 0xDXYN                     |  Draws a sprite at coordinate (VX, VY) that has a width of 8 pixels and a height of N pixels. Each row of 8 pixels is read as bit-coded starting from memory location I. I value does not change after the execution of this instruction. As described above, VF is set to 1 if any screen pixels are flipped from set to unset when the sprite is drawn, and to 0 if that does not happen | DSP V0 V1 0xNN                    |
 | 0xEX9E                     | Skips the next instruction if the key stored in VX is pressed | SKP VX                    |
 | 0xFX00                     | Prints the character stored in the register VX in the console | PRT VX                    |
 | 0xFX0A                     | A key press is awaited, and then stored in VX (blocking operation, all instruction halted until next key event) | STK VX                    |
