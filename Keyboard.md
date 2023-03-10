@@ -1,0 +1,1 @@
+The keyboard of a CHIP-8 has 16 keys from 0-F.
