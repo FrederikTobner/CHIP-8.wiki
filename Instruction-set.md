@@ -7,6 +7,7 @@ Instruction set of the CHIP-8
 | 0x1NNN                     | Jumps to address NNN | JMP 0x0NNN                    |
 | 0x2NNN                     | Calls subroutine at NNN | CAL 0x0NNN                    |
 | 0x3XNN                     | Skips the next instruction if VX equals NN (usually the next instruction is a jump to skip a code block) | SKE VX 0xNN      |
+| 0x4XNN                     | Skips the next instruction if VX equals not NN |SKNE VX 0xNN |
 | 0x6XNN                     | Sets VX to NN | MOV VX 0xNN                     |
 | 0x7XNN                     | Adds NN to VX | ADD VX 0xNN |
 | 0x8XY1                     | Sets VX to VX or VY. (bitwise OR operation)| MOVO VX VY                   |
