@@ -27,6 +27,8 @@ Instruction set of the CHIP-8
 | 0xEX9E                     | Skips the next instruction if the key stored in VX is pressed | SKP VX                    |
 | 0xFX00                     | Prints the character stored in the register VX in the console | PRT VX                    |
 | 0xFX0A                     | A key press is awaited, and then stored in VX (blocking operation, all instruction halted until next key event) | STK VX                    |
+| 0xFX15                     | Sets the delay timer to VX | MOV DT VX                    |
+| 0xFX18                     | Sets the sound timer to VX | MOV ST VX                    |
 | 0xFX1E                     | Adds VX to I. VF is not affected                                                        | ADD I VX               |
 | 0xFX33                     | Stores the representation of VX, with the hundreds digit in memory at location in I, the tens digit at location I+1, and the ones digit at location I+2 | STBC VX                   |
 | 0xFX55                     | Stores from V0 to VX (including VX) in memory, starting at address I. The offset from I is increased by 1 for each value written, but I itself is left unmodified | STMR VX                   |
