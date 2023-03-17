@@ -1,6 +1,8 @@
 Instruction set of the CHIP-8
 | Hexadecimal representation | Description                                                                             | Mnemonic representation |
 |----------------------------|-----------------------------------------------------------------------------------------|-------------------------|
+| 0x0001                     | No operation | NOP |
+| 0x0002                     | Exits the program | EXT                     |
 | 0x00E0                     | Clears the screen | CLS                     |
 | 0x00E1                     | Toggle the graphics system | TGS                     |
 | 0x00EE                     | Returns from a subroutine | RET                     |
