@@ -1,4 +1,5 @@
-The instruction set of CHIP-8 consists of 35 instructions, each represented by a 2-byte hexadecimal number. Below is a list of these instructions, along with their hexadecimal representation, description, and mnemonic representation:
+The instruction set of CHIP-8 consists of 35 instructions, each represented by a 2-byte hexadecimal number. 
+Below is a list of these instructions, along with their hexadecimal representation, description, and mnemonic representation:
 | Hexadecimal representation | Description                                                                             | Mnemonic representation |
 |----------------------------|-----------------------------------------------------------------------------------------|-------------------------|
 | 0x0001                     | No operation | NOP |
