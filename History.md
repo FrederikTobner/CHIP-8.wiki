@@ -8,7 +8,7 @@ Despite its popularity, CHIP-8 was eventually supplanted by more advanced progra
 
 Today, CHIP-8 is often used as a tool for learning about low-level programming and computer architecture, and as a way to create simple games for retro hardware and emulators. Its simplicity and ease of use continue to make it a popular choice for hobbyist game developers and retro computing enthusiasts.
 
-There is official version of CHIP-8 released by a particular company or organization. However, there were various implementations of the CHIP-8 interpreter by different developers and enthusiasts. These implementations were usually customized to suit the needs of the developers or the specific system they were running on. As a result, some implementations had additional instructions or features not present in the original specification.
+There is no official version of CHIP-8 released by a particular company or organization. However, there were various implementations of the CHIP-8 interpreter by different developers and enthusiasts. These implementations were usually customized to suit the needs of the developers or the specific system they were running on. As a result, some implementations had additional instructions or features not present in the original specification.
 
 One of the most popular implementations was the SCHIP (Super CHIP-8) interpreter, which added additional graphics modes, increased memory and sprite sizes, and additional instructions. The SCHIP interpreter allowed for more complex games and graphics, making it a popular choice among developers.
 
