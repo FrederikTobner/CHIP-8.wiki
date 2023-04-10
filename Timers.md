@@ -6,4 +6,4 @@ The sound timer, on the other hand, is used to generate sound effects. When the 
 
 It's important to note that the sound produced by the sound timer is very basic and can only produce a single tone. For this reason, it's often not used in modern CHIP-8 emulators.
 
-Programs can access the values of the delay and sound timers by reading the values stored in the special memory locations Fx15 and Fx18 respectively. Programs can also set the value of the delay timer using the instruction LD Vx, DT and the value of the sound timer using the instruction LD Vx, ST.
+Programs can access the values of the delay and sound timers by reading the values stored in the special memory locations Fx15 and Fx18 respectively. Programs can also set the value of the delay timer using the instruction "MOV VX DT" and the value of the sound timer using the instruction "MOV VX ST".
