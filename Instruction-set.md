@@ -6,8 +6,8 @@ Below is a list of these instructions, along with their hexadecimal representati
 | 0x0001                     | No operation | NOP |
 | 0x0002                     | Exits the program | EXT                     |
 | 0x00E0                     | Clears the screen | CLS                     |
-| 0x00E1                     | Toggle the graphics system | TGS                     |
-| 0x1NNN                     | Jumps to address NNN | JMP 0x0NNN                    |
+| 0x00E1                     | Toggles the graphics system | TGS                     |
+| 0x1NNN                     | Jumps to address NNN and executes the programm starting at this address | JMP 0x0NNN                    |
 | 0x2NNN                     | Calls subroutine at NNN | CAL 0x0NNN                    |
 | 0x3XNN                     | Skips the next instruction if VX equals NN (usually the next instruction is a jump to skip a code block) | SKE VX 0xNN      |
 | 0x4XNN                     | Skips the next instruction if VX equals not NN |SKNE VX 0xNN |
