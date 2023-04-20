@@ -1,4 +1,4 @@
-The CHIP-8 has two timers, the delay timer and the sound timer, which are both 8 bits wide. These timers are used to keep track of time-based events in a CHIP-8 program.
+The CHIP-8 has two timers, the delay timer and the sound timer, which are both 8 bits wide. These timers are used for tracking time-based events in a CHIP-8 program.
 
 The delay timer is typically used to implement time delays or to synchronize events in a CHIP-8 program. When the delay timer is set to a non-zero value, it will decrement by 1 at a rate of 60Hz until it reaches the value zero.
 
